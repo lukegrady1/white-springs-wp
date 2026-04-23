@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Suwannee River &amp; Recreation | White Springs Heritage</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#1c1c19",
+                        "inverse-surface": "#31302d",
+                        "on-secondary-fixed-variant": "#384b3b",
+                        "surface-dim": "#dcdad5",
+                        "primary": "#003345",
+                        "on-secondary-container": "#536856",
+                        "on-primary-fixed": "#001f2b",
+                        "tertiary-container": "#584203",
+                        "surface-bright": "#fcf9f4",
+                        "surface": "#fcf9f4",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#3d2c00",
+                        "secondary-fixed-dim": "#b6ccb7",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffdf9b",
+                        "primary-fixed-dim": "#96ceeb",
+                        "on-primary-fixed-variant": "#044d65",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#0d1f12",
+                        "on-tertiary-container": "#cfaf68",
+                        "tertiary-fixed-dim": "#e4c379",
+                        "on-error": "#ffffff",
+                        "outline": "#71787d",
+                        "surface-tint": "#2a657e",
+                        "on-tertiary-fixed": "#251a00",
+                        "secondary-container": "#cfe6d0",
+                        "surface-container-highest": "#e5e2dd",
+                        "secondary-fixed": "#d2e8d3",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#004b63",
+                        "secondary": "#4f6352",
+                        "primary-fixed": "#bfe8ff",
+                        "outline-variant": "#c0c7cd",
+                        "on-surface": "#1c1c19",
+                        "on-primary-container": "#83bad6",
+                        "surface-container-low": "#f6f3ee",
+                        "on-tertiary-fixed-variant": "#5a4304",
+                        "surface-variant": "#e5e2dd",
+                        "on-surface-variant": "#40484c",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#96ceeb",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f0ede8",
+                        "background": "#fcf9f4",
+                        "surface-container-high": "#ebe8e3",
+                        "inverse-on-surface": "#f3f0eb",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0, 51, 69, 0.4), rgba(0, 51, 69, 0.8));
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fcf9f4]/80 dark:bg-stone-900/80 backdrop-blur-md shadow-sm flex justify-between items-center px-8 h-20 w-full">
+<div class="font-headline text-2xl font-bold text-[#004B63] dark:text-[#00b0e6]">Suwannee &amp; Heritage</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-headline text-lg tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#004B63] transition-colors duration-300" href="#">Heritage</a>
+<a class="font-headline text-lg tracking-tight text-[#004B63] dark:text-[#00b0e6] font-bold border-b-2 border-[#004B63] pb-1" href="#">River</a>
+<a class="font-headline text-lg tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#004B63] transition-colors duration-300" href="#">Trails</a>
+<a class="font-headline text-lg tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#004B63] transition-colors duration-300" href="#">Events</a>
+<a class="font-headline text-lg tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#004B63] transition-colors duration-300" href="#">Visit</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-surface-container-high rounded-full px-4 py-2">
+<span class="material-symbols-outlined text-outline">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm ml-2" placeholder="Search..." type="text"/>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-semibold tracking-wide hover:bg-primary-container transition-all active:scale-95">Plan Trip</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="The majestic Suwannee River" class="w-full h-full object-cover" data-alt="cinematic low angle shot of the dark Suwannee river water with ancient mossy cypress trees and soft misty morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdnSJLPX8O5BsEOkMEff_PeQr6oMZQvp9Gi6nckAd5OQSZ8aMu9QXG5p8nQIrxRN6w0nAcEuHtM6LLUzAncW-SxiXW9VJADpBe9qs5yCkwbAPgoKTGHHKY885n0fBYGkqU0sEktQ0XquM_wKPzsxd77xSZc0lWpqfw0das8R9nqhixZxkIv6R8H967uWzgLJtF6L508XRUL5N8mBw9WOVpKvbq8JsLU9fQSKZRMyTotmrsdMZ7wtvbcPBACgNMO8EABCfByRprk5U"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<h1 class="font-headline text-display-lg text-white text-6xl md:text-8xl leading-none mb-6">The Suwannee River</h1>
+<p class="font-body text-xl md:text-2xl text-primary-fixed-dim font-light tracking-wide uppercase italic">Florida's Most Legendary Waterway</p>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+<span class="text-white/60 font-label text-xs tracking-widest uppercase">Scroll to Explore</span>
+<span class="material-symbols-outlined text-white">expand_more</span>
+</div>
+</header>
+<!-- Editorial Section -->
+<section class="py-24 px-8 bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16 items-center">
+<div class="lg:w-1/2 order-2 lg:order-1">
+<div class="relative">
+<img alt="Historic riverbank" class="rounded-lg shadow-2xl relative z-10" data-alt="vintage toned landscape of a winding river at dusk with silhouettes of willow trees and a calm water surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT-9toIp0g9fgajArikawhmsdBIIp_LKk35hRejeq_9l0JGuCtPyVam-5E0Yir_2IC_tsYSfvzLP9D_5aQ04hsb6-FG4GoOc_tFBAhft01fdSkDY-9KaEbZYMsnMyxnj8wa1vL2QievDC-h4AMBz2U_7GfRXeeBpZZVYAsZ62Xpm4znA2zzhKZXzPgFaDrUMyWPKvz0ViZ0R-kr3FnvNUaacgF-uRBpqyDxDvehOgzpPpDDb-KvXYmYmCp6ZTaalMpxEhkUOi39mE"/>
+<div class="absolute -top-12 -left-12 w-48 h-48 bg-tertiary-fixed opacity-20 -z-0 rounded-full blur-3xl"></div>
+</div>
+</div>
+<div class="lg:w-1/2 order-1 lg:order-2">
+<h2 class="font-headline text-5xl text-primary mb-8 leading-tight">A River of Song &amp; Story</h2>
+<div class="space-y-6 text-on-surface-variant text-lg leading-relaxed font-light">
+<p>The Suwannee River isn't just a body of water; it is the lifeblood of White Springs. Forming our town's northern boundary, this historic blackwater river winds through towering limestone cliffs and centuries-old cypress swamps.</p>
+<p>Immortalized by Stephen Foster's "Old Folks at Home," the river has become a global symbol of the American South. Here in White Springs, its dark, tannic waters hold the echoes of indigenous tribes, pioneers, and the golden era of Florida tourism.</p>
+<p class="font-headline italic text-tertiary text-2xl pt-4">"Way down upon the Swanee River, Far, far away..."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Recreation Grid -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="mb-16">
+<h2 class="font-headline text-4xl text-primary mb-4">Explore the River</h2>
+<div class="h-1 w-24 bg-tertiary"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Activity Card 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl hover:shadow-xl transition-all group border border-outline-variant/10">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-6 group-hover:scale-110 transition-transform">kayaking</span>
+<h3 class="font-headline text-2xl text-on-surface mb-3">Canoeing &amp; Kayaking</h3>
+<p class="text-on-surface-variant font-light">Paddle through history on the blackwater river, navigating gentle curves and scenic vistas.</p>
+</div>
+<!-- Activity Card 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl hover:shadow-xl transition-all group border border-outline-variant/10">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-6 group-hover:scale-110 transition-transform">set_meal</span>
+<h3 class="font-headline text-2xl text-on-surface mb-3">Fishing</h3>
+<p class="text-on-surface-variant font-light">Bass, bream, and catfish thrive in the deep bends and underwater structures of the riverbed.</p>
+</div>
+<!-- Activity Card 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl hover:shadow-xl transition-all group border border-outline-variant/10">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-6 group-hover:scale-110 transition-transform">hiking</span>
+<h3 class="font-headline text-2xl text-on-surface mb-3">Hiking</h3>
+<p class="text-on-surface-variant font-light">Access the Florida National Scenic Trail and explore miles of diverse riverfront ecosystems.</p>
+</div>
+<!-- Activity Card 4 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl hover:shadow-xl transition-all group border border-outline-variant/10">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-6 group-hover:scale-110 transition-transform">visibility</span>
+<h3 class="font-headline text-2xl text-on-surface mb-3">Wildlife Viewing</h3>
+<p class="text-on-surface-variant font-light">Spot blue herons, sunning turtles, and the legendary jumping Gulf Sturgeon.</p>
+</div>
+<!-- Activity Card 5 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl hover:shadow-xl transition-all group border border-outline-variant/10">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-6 group-hover:scale-110 transition-transform">pool</span>
+<h3 class="font-headline text-2xl text-on-surface mb-3">Swimming</h3>
+<p class="text-on-surface-variant font-light">Cool off in the spring-fed waters and natural swimming holes along the river's edge.</p>
+</div>
+<!-- Activity Card 6 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl hover:shadow-xl transition-all group border border-outline-variant/10">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-6 group-hover:scale-110 transition-transform">nature_people</span>
+<h3 class="font-headline text-2xl text-on-surface mb-3">Camping</h3>
+<p class="text-on-surface-variant font-light">Stay under the stars at primitive campsites or full-service local campgrounds.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- State Park Callout -->
+<section class="py-24 px-8 overflow-hidden">
+<div class="max-w-7xl mx-auto bg-primary-container rounded-2xl flex flex-col md:flex-row items-stretch overflow-hidden shadow-2xl">
+<div class="md:w-1/2">
+<img alt="Stephen Foster Park" class="w-full h-full object-cover min-h-[400px]" data-alt="majestic white carillon tower emerging from a green forest with clear blue sky and soft afternoon light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwZffpJudioOhDnSPf9Kpr7Ho5Wliqd7d-1YiB8V7ch8fw30OfbcgWDI_CJU_IEaeKE2JrTCl2Ip3MSv92jtorOFu9yfoQj4omKULR0ppHTgoPvl-PeXXIQdNuh98g-3TfSYwsT2I_Sc6qWAQ14T2x60d8ATy_I-vcxR2gDahLB04Kph_Z1iwvD5jd5RJnuVVrRjO8B5wDf0qnM3h98GbTbmvSvjOyPVAxIkMT8zhaLOnF69Omwf2DQzSGfFrYtYUvVPu2kabGHZM"/>
+</div>
+<div class="md:w-1/2 p-12 lg:p-16 flex flex-col justify-center">
+<span class="text-on-primary-container uppercase tracking-widest text-sm font-bold mb-4 block">Featured Destination</span>
+<h2 class="font-headline text-4xl text-white mb-6 leading-tight">Stephen Foster Folk Culture Center State Park</h2>
+<p class="text-on-primary-container text-lg mb-8 font-light">Experience the music and crafts of Florida’s past. Home to the 97-bell carillon and the Florida Folk Festival, this park is the cultural heart of the Suwannee.</p>
+<div>
+<button class="bg-tertiary-fixed text-on-tertiary-fixed px-8 py-4 rounded-lg font-bold hover:bg-tertiary-fixed-dim transition-colors inline-flex items-center gap-2">
+                        Plan Your Visit
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Visitor Tips & Map Section -->
+<section class="py-24 px-8 bg-surface">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20">
+<div>
+<h2 class="font-headline text-4xl text-primary mb-8">River Wisdom</h2>
+<div class="space-y-8">
+<div class="flex gap-6">
+<span class="w-12 h-12 flex-shrink-0 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center font-bold">01</span>
+<div>
+<h4 class="font-headline text-xl mb-2">Check Water Levels</h4>
+<p class="text-on-surface-variant font-light">The Suwannee's character changes with its height. High water hides shoals; low water creates new beaches.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="w-12 h-12 flex-shrink-0 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center font-bold">02</span>
+<div>
+<h4 class="font-headline text-xl mb-2">Respect the Wildlife</h4>
+<p class="text-on-surface-variant font-light">Keep a safe distance from sturgeon and alligators. Observe from afar and leave no trace of your visit.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="w-12 h-12 flex-shrink-0 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center font-bold">03</span>
+<div>
+<h4 class="font-headline text-xl mb-2">Sun &amp; Bug Safety</h4>
+<p class="text-on-surface-variant font-light">The Florida sun is intense on the water. Use biodegradable sunscreen and carry insect repellent for trail hikes.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary-fixed-dim/10 rounded-2xl -z-10 group-hover:scale-105 transition-transform duration-500"></div>
+<div class="bg-surface-container h-full min-h-[500px] rounded-xl overflow-hidden relative border border-outline-variant/30">
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center p-8">
+<span class="material-symbols-outlined text-6xl text-primary/40 mb-4">map</span>
+<h3 class="font-headline text-2xl text-primary mb-2">Interactive Recreation Map</h3>
+<p class="text-on-surface-variant max-w-xs mx-auto mb-8 font-light italic">Locate boat ramps, trailheads, and scenic overlooks throughout the town limits.</p>
+<button class="border-2 border-primary text-primary px-8 py-3 rounded-lg font-bold hover:bg-primary hover:text-white transition-all">Launch Map Viewer</button>
+</div>
+<!-- Placeholder Map Background -->
+<div class="opacity-20 pointer-events-none grayscale contrast-125">
+<img alt="Map context" class="w-full h-full object-cover" data-alt="abstract top down map view of a river valley with soft green and blue topographic lines" data-location="White Springs, Florida" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEAzk6xSw1lnU_EQZMvU1b1fTpWBu2qw5UE1TGz5TLylNRjnRN_YK_SguAlFjovRuuVLlK9Ku9XCGnUjasLqKi_6fphaByemoU_1bQoNnqw_4h53W46WfpoU7p8LfWd2IKgX5IeN-nw0WtPpSkmmYDdf3XBMEkxgF5TtDa6kyVW20Cm43nayDJzaz4UcmPIKHBl7YgLysS8ibLp3nNNmmkoqeDpMboNrP5IxkQR2udYeTJ1UAgjC2iB82YnJb0oIbjAtjkNHQ3ACM"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-stone-100 dark:bg-stone-950 w-full py-12 px-8 mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
+<div>
+<div class="font-headline italic text-xl text-stone-800 dark:text-stone-200 mb-4">White Springs Heritage Society</div>
+<p class="font-body text-sm text-stone-500 dark:text-stone-400 max-w-md">© 2024 White Springs Heritage Society. Preserving the Suwannee’s Legacy through conservation, education, and community.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-3">
+<a class="font-body text-sm text-stone-500 dark:text-stone-400 hover:text-[#004B63] dark:hover:text-white transition-colors" href="#">Historical Archive</a>
+<a class="font-body text-sm text-stone-500 dark:text-stone-400 hover:text-[#004B63] dark:hover:text-white transition-colors" href="#">State Park Info</a>
+<a class="font-body text-sm text-stone-500 dark:text-stone-400 hover:text-[#004B63] dark:hover:text-white transition-colors" href="#">River Safety</a>
+</div>
+<div class="flex flex-col gap-3">
+<a class="font-body text-sm text-stone-500 dark:text-stone-400 hover:text-[#004B63] dark:hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="font-body text-sm text-stone-500 dark:text-stone-400 hover:text-[#004B63] dark:hover:text-white transition-colors" href="#">Contact</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- FAB (Suppressed on details, but keeping for Home/Rec context as per instructions) -->
+<button class="fixed bottom-8 right-8 bg-primary text-on-primary w-16 h-16 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform active:scale-95 group z-40">
+<span class="material-symbols-outlined text-3xl">add</span>
+<span class="absolute right-20 bg-primary text-on-primary px-4 py-2 rounded-lg text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl pointer-events-none">Book a Guide</span>
+</button>
+</body></html>

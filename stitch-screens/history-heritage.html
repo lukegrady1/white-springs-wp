@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#1c1c19",
+                    "surface-variant": "#e5e2dd",
+                    "secondary": "#4f6352",
+                    "on-error": "#ffffff",
+                    "primary": "#003345",
+                    "primary-fixed": "#bfe8ff",
+                    "surface-dim": "#dcdad5",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#cfe6d0",
+                    "on-background": "#1c1c19",
+                    "inverse-surface": "#31302d",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#fcf9f4",
+                    "on-tertiary-container": "#cfaf68",
+                    "on-surface-variant": "#40484c",
+                    "secondary-fixed": "#d2e8d3",
+                    "outline-variant": "#c0c7cd",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#5a4304",
+                    "on-secondary-container": "#536856",
+                    "secondary-fixed-dim": "#b6ccb7",
+                    "surface-container-highest": "#e5e2dd",
+                    "tertiary-fixed-dim": "#e4c379",
+                    "surface-container-low": "#f6f3ee",
+                    "tertiary": "#3d2c00",
+                    "surface-container-high": "#ebe8e3",
+                    "on-primary-fixed-variant": "#044d65",
+                    "inverse-on-surface": "#f3f0eb",
+                    "on-secondary-fixed": "#0d1f12",
+                    "on-tertiary-fixed": "#251a00",
+                    "surface": "#fcf9f4",
+                    "background": "#fcf9f4",
+                    "inverse-primary": "#96ceeb",
+                    "outline": "#71787d",
+                    "on-primary-fixed": "#001f2b",
+                    "on-primary-container": "#83bad6",
+                    "surface-container": "#f0ede8",
+                    "on-primary": "#ffffff",
+                    "primary-container": "#004b63",
+                    "primary-fixed-dim": "#96ceeb",
+                    "on-secondary-fixed-variant": "#384b3b",
+                    "tertiary-container": "#584203",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffdf9b",
+                    "surface-tint": "#2a657e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .font-noto-serif { font-family: 'Noto Serif', serif; }
+        .font-manrope { font-family: 'Manrope', sans-serif; }
+        .text-display-lg { font-size: 3.5rem; line-height: 1.1; }
+        .text-headline-md { font-size: 1.75rem; line-height: 1.3; }
+        .text-body-lg { font-size: 1rem; line-height: 1.6; }
+        .text-label-md { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { backdrop-filter: blur(20px); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-manrope">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 glass-nav shadow-ambient">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<span class="text-2xl font-bold font-noto-serif text-primary">White Springs</span>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-primary border-b-2 border-primary pb-1 font-manrope text-label-md transition-colors duration-300" href="#">Heritage</a>
+<a class="text-on-surface-variant hover:text-primary-container font-manrope text-label-md transition-colors duration-300" href="#">Nature</a>
+<a class="text-on-surface-variant hover:text-primary-container font-manrope text-label-md transition-colors duration-300" href="#">Events</a>
+<a class="text-on-surface-variant hover:text-primary-container font-manrope text-label-md transition-colors duration-300" href="#">Visit</a>
+</div>
+<div class="flex items-center space-x-4">
+<span class="material-symbols-outlined text-primary cursor-pointer scale-95 transition-transform hover:scale-100" data-icon="menu">menu</span>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Editorial Hero Section -->
+<section class="max-w-7xl mx-auto px-8 py-20 lg:py-32 flex flex-col lg:flex-row items-center gap-12 overflow-hidden">
+<div class="w-full lg:w-1/2 space-y-8 z-10">
+<span class="text-label-md text-secondary uppercase">A Curated Archive</span>
+<h1 class="font-noto-serif text-display-lg text-primary tracking-tight">A Town Rooted in History</h1>
+<p class="text-body-lg text-on-surface-variant max-w-md">
+                    Nestled along the deep, rhythmic banks of the Suwannee River, White Springs preserves a legacy of Victorian grandeur and timeless natural beauty.
+                </p>
+<div class="flex pt-4">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-xl font-bold transition-all hover:bg-primary-container">Explore the Archives</button>
+</div>
+</div>
+<div class="w-full lg:w-3/5 relative h-[500px] lg:h-[700px] -mr-32">
+<img class="w-full h-full object-cover rounded-xl shadow-xl" data-alt="Moody river landscape with ancient cypress trees draped in Spanish moss reflecting in dark Suwannee River waters at dawn with ethereal light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALOM5-idMzPQpFpHzKUkPwkic3NsYzDKiKsyqAh-dD97h143tCf15m8bCEe7kL3VO95GDjtNzVTBY_ffyI9XmYaqxm_Pfpm_185QzPTppvXCYWWW8RD_CG0CbAPsWvm8L7zejuxl8O6RXwCIb8Yh1ZUPz-VBepGbKVC8XYAe-ZSEJt3coh6DwPLyzRk8p1QY-wLEasWv1wsUcdHgXQ8-4jXRo3pjGiuew5Zy185gpR3nGxx1sO9J08HzJZmTP8GbSTMsnFhLGLd5c"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-transparent to-transparent"></div>
+</div>
+</section>
+<!-- Quote Section -->
+<section class="bg-surface-container-low py-24">
+<div class="max-w-4xl mx-auto px-8 text-center">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-6xl mb-6" data-icon="format_quote">format_quote</span>
+<p class="font-noto-serif text-3xl italic text-on-surface-variant leading-relaxed">
+                    "Way down upon the Suwannee River..."
+                </p>
+<p class="mt-6 text-label-md text-secondary uppercase tracking-widest">— The Spirit of the Springs</p>
+</div>
+</section>
+<!-- Heritage Timeline Section -->
+<section class="max-w-7xl mx-auto px-8 py-32 grid grid-cols-1 lg:grid-cols-12 gap-16">
+<div class="lg:col-span-4 sticky top-32 h-fit">
+<h2 class="font-noto-serif text-headline-md text-primary mb-6">The Heritage Timeline</h2>
+<p class="text-body-lg text-on-surface-variant">
+                    Tracing the evolution from sacred mineral springs to a flourishing Victorian health resort and cultural epicenter.
+                </p>
+</div>
+<div class="lg:col-span-8 relative">
+<!-- Golden Timeline Line -->
+<div class="absolute left-0 lg:left-8 top-0 h-full w-[2px] bg-tertiary-fixed-dim"></div>
+<div class="space-y-20">
+<!-- Timeline Item -->
+<div class="relative pl-10 lg:pl-20">
+<div class="absolute left-[-5px] lg:left-[27px] top-2 w-3 h-3 bg-tertiary rounded-full ring-4 ring-surface"></div>
+<h3 class="font-noto-serif text-2xl text-primary mb-2">Pre-1800s</h3>
+<p class="text-body-lg text-on-surface-variant">Native Americans prized the mineral springs for their healing properties, considering the site a sacred neutral ground.</p>
+</div>
+<!-- Timeline Item -->
+<div class="relative pl-10 lg:pl-20">
+<div class="absolute left-[-5px] lg:left-[27px] top-2 w-3 h-3 bg-tertiary rounded-full ring-4 ring-surface"></div>
+<h3 class="font-noto-serif text-2xl text-primary mb-2">1827</h3>
+<p class="text-body-lg text-on-surface-variant">Town established as a center of commerce and community, serving as a hub for the growing frontier of Florida.</p>
+</div>
+<!-- Timeline Item -->
+<div class="relative pl-10 lg:pl-20">
+<div class="absolute left-[-5px] lg:left-[27px] top-2 w-3 h-3 bg-tertiary rounded-full ring-4 ring-surface"></div>
+<h3 class="font-noto-serif text-2xl text-primary mb-2">Late 1800s</h3>
+<div class="mb-4 rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-64 object-cover" data-alt="Archival style photograph of a grand Victorian hotel with wrap-around porches and ornate white wood architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBec_H9fg1hr7ivcjBMkT4AwuyfRKKpFF-WR3AOyJAV4BOMWHhx6hzsLQdyuRUaDPJKeu8MQRSiaiPcM5XBX26P65i5hdrCYYbxg09zVdzre630nytaWhjjGNOdfZV9nfcEmOdf90N8ZUkL0BNQ9ZyzHxzzGG-4hLsd5f1yKS9xb4MzjJsRtaRwEeFiYz8x2TahZ8YIyjJ_2Ev47R30iU4IMrEH7mlEvoU64rcpn2qp3FzZgIyYXXpDjJSjlJPut0zVnBSFG6XRwfg"/>
+</div>
+<p class="text-body-lg text-on-surface-variant">Becomes a fashionable health resort, drawing visitors from across the Southeast to its grand Victorian hotels and the restorative sulfur springs.</p>
+</div>
+<!-- Timeline Item -->
+<div class="relative pl-10 lg:pl-20">
+<div class="absolute left-[-5px] lg:left-[27px] top-2 w-3 h-3 bg-tertiary rounded-full ring-4 ring-surface"></div>
+<h3 class="font-noto-serif text-2xl text-primary mb-2">1897</h3>
+<p class="text-body-lg text-on-surface-variant">National Register of Historic Places recognizes the White Springs Historic District, securing its architectural legacy.</p>
+</div>
+<!-- Timeline Item -->
+<div class="relative pl-10 lg:pl-20">
+<div class="absolute left-[-5px] lg:left-[27px] top-2 w-3 h-3 bg-tertiary rounded-full ring-4 ring-surface"></div>
+<h3 class="font-noto-serif text-2xl text-primary mb-2">1953</h3>
+<p class="text-body-lg text-on-surface-variant">First Florida Folk Festival held at the Stephen Foster memorial, beginning a legacy of cultural celebration that continues to this day.</p>
+</div>
+<!-- Timeline Item -->
+<div class="relative pl-10 lg:pl-20">
+<div class="absolute left-[-5px] lg:left-[27px] top-2 w-3 h-3 bg-tertiary rounded-full ring-4 ring-surface"></div>
+<h3 class="font-noto-serif text-2xl text-primary mb-2">Present</h3>
+<p class="text-body-lg text-on-surface-variant font-bold">Home to ~740 residents and the Stephen Foster Folk Culture Center, preserving the spirit of the Suwannee for new generations.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Key Facts Section (Bento Grid Style) -->
+<section class="max-w-7xl mx-auto px-8 py-20">
+<div class="bg-surface-container rounded-3xl p-12 lg:p-20">
+<div class="mb-12">
+<h2 class="font-noto-serif text-headline-md text-primary">Town Vitality</h2>
+<div class="w-20 h-1 bg-secondary mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Fact Card -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl transition-transform hover:translate-y-[-4px]">
+<span class="text-label-md text-secondary uppercase block mb-2">Founded</span>
+<div class="font-noto-serif text-3xl text-primary">circa 1827</div>
+</div>
+<!-- Fact Card -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl transition-transform hover:translate-y-[-4px]">
+<span class="text-label-md text-secondary uppercase block mb-2">County</span>
+<div class="font-noto-serif text-3xl text-primary">Hamilton</div>
+</div>
+<!-- Fact Card -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl transition-transform hover:translate-y-[-4px]">
+<span class="text-label-md text-secondary uppercase block mb-2">Area</span>
+<div class="font-noto-serif text-3xl text-primary">1.7 sq miles</div>
+</div>
+<!-- Fact Card -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl transition-transform hover:translate-y-[-4px]">
+<span class="text-label-md text-secondary uppercase block mb-2">Elevation</span>
+<div class="font-noto-serif text-3xl text-primary">~86ft</div>
+</div>
+<!-- Fact Card -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl lg:col-span-2 transition-transform hover:translate-y-[-4px] flex justify-between items-center">
+<div>
+<span class="text-label-md text-secondary uppercase block mb-2">Population</span>
+<div class="font-noto-serif text-3xl text-primary">~740 residents</div>
+</div>
+<span class="material-symbols-outlined text-secondary text-5xl opacity-20" data-icon="groups">groups</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full bg-surface-container-highest flex flex-col md:flex-row justify-between items-center px-12 py-12 mt-20 border-t border-outline-variant/15">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<h4 class="text-lg font-noto-serif text-on-surface mb-2">Town of White Springs</h4>
+<p class="font-manrope text-label-md text-on-surface-variant opacity-80">© 2024 Town of White Springs. All Rights Reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-manrope text-label-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-manrope text-label-md" href="#">Accessibility</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-manrope text-label-md" href="#">Contact Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-manrope text-label-md underline decoration-tertiary" href="#">Archive Registry</a>
+</div>
+</footer>
+<!-- Side Navigation (Suppressed for focused content but exists in JSON) -->
+<aside class="hidden lg:flex flex-col fixed left-0 top-0 h-screen py-8 px-4 w-64 bg-surface-container-low border-r border-outline-variant/15 transform -translate-x-full transition-transform">
+<div class="mb-12 px-4">
+<div class="flex items-center space-x-3 mb-2">
+<span class="material-symbols-outlined text-primary" data-icon="water">water</span>
+<span class="text-xl font-bold font-noto-serif text-primary">White Springs</span>
+</div>
+<span class="text-label-md text-on-surface-variant">The Curated Archive</span>
+</div>
+<nav class="space-y-2 px-2">
+<a class="flex items-center space-x-3 p-3 text-on-surface-variant hover:bg-surface-variant/10 rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" data-icon="water">water</span>
+<span>Suwannee River</span>
+</a>
+<a class="flex items-center space-x-3 p-3 bg-secondary-container text-on-secondary-container rounded-lg font-bold" href="#">
+<span class="material-symbols-outlined" data-icon="home_work">home_work</span>
+<span>Historic District</span>
+</a>
+<a class="flex items-center space-x-3 p-3 text-on-surface-variant hover:bg-surface-variant/10 rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" data-icon="nature_people">nature_people</span>
+<span>The Springs</span>
+</a>
+<a class="flex items-center space-x-3 p-3 text-on-surface-variant hover:bg-surface-variant/10 rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" data-icon="library_books">library_books</span>
+<span>Archive</span>
+</a>
+</nav>
+<div class="mt-auto px-4">
+<button class="w-full bg-primary text-on-primary py-3 rounded-lg font-bold">Plan a Visit</button>
+</div>
+</aside>
+</body></html>

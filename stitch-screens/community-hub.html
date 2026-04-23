@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#cfe6d0",
+                        "primary": "#003345",
+                        "on-secondary-fixed": "#0d1f12",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#96ceeb",
+                        "surface-container-low": "#f6f3ee",
+                        "on-background": "#1c1c19",
+                        "surface-dim": "#dcdad5",
+                        "surface": "#fcf9f4",
+                        "on-secondary-container": "#536856",
+                        "tertiary": "#3d2c00",
+                        "on-primary-fixed": "#001f2b",
+                        "secondary-fixed": "#d2e8d3",
+                        "background": "#fcf9f4",
+                        "surface-variant": "#e5e2dd",
+                        "primary-container": "#004b63",
+                        "surface-tint": "#2a657e",
+                        "on-tertiary-fixed-variant": "#5a4304",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdf9b",
+                        "on-primary-container": "#83bad6",
+                        "on-error": "#ffffff",
+                        "on-surface": "#1c1c19",
+                        "secondary-fixed-dim": "#b6ccb7",
+                        "on-surface-variant": "#40484c",
+                        "inverse-surface": "#31302d",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#4f6352",
+                        "on-tertiary-fixed": "#251a00",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#fcf9f4",
+                        "primary-fixed-dim": "#96ceeb",
+                        "tertiary-container": "#584203",
+                        "surface-container-highest": "#e5e2dd",
+                        "on-primary-fixed-variant": "#044d65",
+                        "primary-fixed": "#bfe8ff",
+                        "outline-variant": "#c0c7cd",
+                        "on-secondary-fixed-variant": "#384b3b",
+                        "outline": "#71787d",
+                        "tertiary-fixed-dim": "#e4c379",
+                        "surface-container-high": "#ebe8e3",
+                        "on-tertiary-container": "#cfaf68",
+                        "on-tertiary": "#ffffff",
+                        "surface-container": "#f0ede8",
+                        "inverse-on-surface": "#f3f0eb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-transition {
+            transition: background-color 0.3s ease;
+        }
+        .no-line {
+            border: none !important;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(28,28,25,0.06)] no-line">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="font-noto-serif text-2xl italic font-bold text-[#004B63] dark:text-sky-500">
+                White Springs Heritage
+            </div>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="font-noto-serif text-lg tracking-tight font-medium text-on-surface-variant/70 hover:text-on-surface transition-colors hover:bg-surface-bright/20 transition-all duration-300" href="#">Municipal</a>
+<a class="font-noto-serif text-lg tracking-tight font-medium text-[#004B63] border-b-2 border-[#004B63] pb-1" href="#">Community</a>
+<a class="font-noto-serif text-lg tracking-tight font-medium text-on-surface-variant/70 hover:text-on-surface transition-colors hover:bg-surface-bright/20 transition-all duration-300" href="#">Archive</a>
+<a class="font-noto-serif text-lg tracking-tight font-medium text-on-surface-variant/70 hover:text-on-surface transition-colors hover:bg-surface-bright/20 transition-all duration-300" href="#">Suwannee River</a>
+<a class="font-noto-serif text-lg tracking-tight font-medium text-on-surface-variant/70 hover:text-on-surface transition-colors hover:bg-surface-bright/20 transition-all duration-300" href="#">Events</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#004B63] text-2xl cursor-pointer scale-95 active:opacity-80 transition-transform">account_circle</span>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[870px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-75" data-alt="Cinematic panoramic view of the dark tea-colored Suwannee River at sunset with ancient cypress trees draped in Spanish moss reflecting in the water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoWafSUaWi30OGc8v8mvGMVB9xY1pTPRwnoysuxEGc14QxvcGjQlaS6g7hlI8SjjC1rtWHDH1BWR2HM9foYr8FmYPgflp3HWElcBYmXYSi2TmQk8aq5SnOub2lsm376EjBma4Sx4vpO9IcvPbnr4HQf2ZTMJz8cja1VKxFLz63iloEIlxWVzjLm__UsvOUMCM2cf6eyeDY8APUF2Fa49emBct3tJB9QlpZeu-1ZpNqeNdIUmkMg7CZAtPLxQMeMdDrXhU0_WKDX1k"/>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-primary/20 to-surface"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<h1 class="font-headline text-[4rem] leading-tight text-white drop-shadow-lg mb-6">
+                        Discover White Springs
+                    </h1>
+<p class="font-body text-xl text-white/90 font-light tracking-wide max-w-lg leading-relaxed">
+                        A community rooted in history, nature, and culture. Experience the timeless flow of the Suwannee River and the enduring spirit of Florida's first tourist destination.
+                    </p>
+<div class="mt-10 flex gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-medium hover:bg-primary-container transition-all scale-95 active:scale-90">
+                            Explore the Archive
+                        </button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-lg font-medium hover:bg-white/20 transition-all">
+                            Visitor Guide
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Editorial Grid Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-xl">
+<span class="font-label uppercase tracking-[0.2em] text-on-surface-variant opacity-70 mb-4 block">The Heritage Collection</span>
+<h2 class="font-headline text-5xl text-primary leading-tight">Preserving the heartbeat of the Suwannee</h2>
+</div>
+<p class="font-body text-on-surface-variant max-w-sm mb-2">
+                        Dive deep into the stories that shaped our town, from the ancient mineral springs to the soulful melodies of the Folk Festival.
+                    </p>
+</div>
+<!-- Bento-style Editorial Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Card 1: About -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl bg-surface-container-low h-[500px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90" data-alt="Aerial drone photography of a small historic Florida town surrounded by lush dense green forests and the winding dark river" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXY-lyjCtDvwf9AYRrksGgr2UWsci3ZHFHLG1xq6PVxLRN1_2BRu4H4wg1sHAQfUy--T2HKci1sT86zWyaOACxUzp7WiPYwvqvxv34iJXTeb-oQf2B5wq_iHjV-TgllN_6CH1oAMI49t78zcF3faAK2CMghXrsjyBNEBk7mzPdfUM3smzTrzxigneRypXsmlvqdm0RUbFavI0RnNPk6WgZiuyRkEJ-eVblkF56e9YbJvPN8m7L-8ge6j_zgSt_kwW6iF4c5Pj34LE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10 text-white">
+<h3 class="font-headline text-3xl mb-3">About White Springs</h3>
+<p class="font-body text-white/80 max-w-md">An overview of our historic river town, where every corner holds a piece of Florida's soul.</p>
+<span class="mt-6 inline-flex items-center gap-2 font-label uppercase tracking-widest text-sm text-secondary-fixed">Read More <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+</div>
+</div>
+<!-- Card 2: History -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-surface-container-low h-[500px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Stately historic Victorian house with a large wrap-around porch and white trim nestled among ancient oak trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-_YUvuBD1qrp1m2wHz7Zh9kbLEfofclcHGnOfO9Tkhm98ORoxPmqQNdFPXPy-R9-Wb7lRcJnIchqXdWvr_7_8xyN8mi-Xhi-rwkB2UZ4uyfMr4s7F1TTlxDhhkwiuEfPtmFqRc-gsb3czAMiZ7arTfojYrs_0lp8-ibKKYIds6RBcahqbVJOkGL4N3zeX1QHLFJZZQyP0PUam7R3hAQYaYUX5wUz1Sk-umgc5SmMrmp7XsanWSOFCk5aOYhWhVUa2Bosl_Gx6ftc"/>
+<div class="absolute inset-0 bg-surface-container-low/20 group-hover:bg-transparent transition-colors"></div>
+<div class="absolute inset-0 flex flex-col justify-end p-8 bg-gradient-to-t from-tertiary/90 to-transparent">
+<h3 class="font-headline text-2xl text-white mb-2">History &amp; Heritage</h3>
+<p class="font-body text-white/70 text-sm">Victorian architecture and the legacy of our healing mineral springs.</p>
+</div>
+</div>
+<!-- Card 3: Folk Festival -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-surface-container-low h-[400px]">
+<img class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Folk musicians playing acoustic guitars and banjos on an outdoor wooden stage under soft golden stage lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClaVPNr7_t7aqDSduzh-Drd99l258pGmhPfybQgzYfDwCbpm6cp4-EjvZ8F1HgYgSDmbYnlnHUgCjpWTVS7s4Z76IBdofcgCZKCFzSBY-j3j2mbkleWVNBPnPijvfPPmA-LiUztf8qHMu3TkNU97yd9KmLKbOY7mr0r3rr0R0U2Evfq2c24omWRo_RfwuntH-b6vfjwCxXLwleckn44_b5YsxvIOhGOZi3ao2AO8RlsmY8qUl74ScyoXpcBjJIoW4DXZFNmUwxTdA"/>
+<div class="absolute inset-0 bg-secondary-container/40 mix-blend-multiply"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end">
+<h3 class="font-headline text-2xl text-primary mb-2">Florida Folk Festival</h3>
+<p class="font-body text-on-surface-variant text-sm">Join us for the nation's longest-running celebration of music and tradition.</p>
+</div>
+</div>
+<!-- Card 4: Recreation -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-surface-container-low h-[400px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="People paddling colorful kayaks down a calm river surrounded by dense forest greenery and soft morning mist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZnTkLe6tt5zSMc5T4JG9xOuoLgeDHwPhG2yl3oOyoEHP9hkU3ve1bQRxVP3eCPpvXOKRXqPJHSmtqbTxklsIfVXXR8TsDrMR4jHWAoUtjtDlWdx2KIp39v7qwWfrqwgexUGS-gcCeAw1FStdHFrsrbOCJ9woUPEOLK3AFALF6QNdAurpdP4QFu-eX8u90s9d6tD7w-i6qlbLUY6jUFu4o5ImLUc9V1FN3w6iWgD6sZJBJ1HFp3npvhy_bJq4YYDmNxWKA8YzlRbg"/>
+<div class="absolute inset-0 bg-primary/30 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end bg-gradient-to-t from-black/60 to-transparent">
+<h3 class="font-headline text-2xl text-white mb-2">Suwannee River &amp; Recreation</h3>
+<p class="font-body text-white/80 text-sm">Explore kayaking, fishing, and scenic hiking paths along the riverbanks.</p>
+</div>
+</div>
+<!-- Card 5: Stephen Foster -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-surface-container-low h-[400px]">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A tall elegant brick carillon tower standing against a clear blue sky surrounded by park manicured lawns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoS9jac0z4b6D-KS1htiMDQ7ZLZM75X9vgohRWnr7pa-qJYuPUOfWpLFQ8tU3eqIAhDPvZTsukj2llhEdmDCGXWzrYamHXV6kmTKbye8YVJ3tCgKsF5ZIIUlbenN0QkX6cs4Cm6KFoa8F64_5mQ6jJ629h0eehxGhNFjqAF4sZxVYe3jCnOKUPmSkgFxw8bTI4uLXWOaNL87_QzSym3JOh7aQOQa7gKGrblG67nO2R80jWXvGHIrFn0R1KS4hWban3-GWvH5YRrGs"/>
+<div class="absolute inset-0 border-[16px] border-surface-container-low/50 m-4 group-hover:border-white/20 transition-all"></div>
+<div class="absolute inset-0 p-10 flex flex-col justify-center text-center bg-white/10 backdrop-blur-[2px]">
+<h3 class="font-headline text-2xl text-primary mb-2">Stephen Foster State Park</h3>
+<p class="font-body text-on-surface-variant text-sm">Home of the majestic Carillon tower and historic museum.</p>
+</div>
+</div>
+<!-- Card 6: Visitor Info -->
+<div class="md:col-span-12 group relative overflow-hidden rounded-xl bg-surface-container-high h-[300px] flex items-center">
+<div class="w-full md:w-1/2 p-12">
+<h3 class="font-headline text-3xl text-primary mb-4">Visitor Information</h3>
+<p class="font-body text-on-surface-variant mb-6">Everything you need to plan your perfect escape to the banks of the Suwannee. Maps, accommodations, and local secrets.</p>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-lg font-medium flex items-center gap-2 hover:bg-primary-container transition-all">
+                                Plan Your Visit <span class="material-symbols-outlined">map</span>
+</button>
+</div>
+<div class="hidden md:block w-1/2 h-full relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Detailed vintage-style illustrated map of a river park showing trails and points of interest on aged parchment texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpq-vG4y5FVj8lDuNpnYhZsVOMFSqIHJxrZFIPF4q1T29ePAReikjx1MJSURdlOtrxF5VQVmE2nwqFUL33CEdY2ILERZJiL6Lk3YEu4bp2sjjcqg7GXPT1dRUdQJAoTfrN7Dv8K19c9Y3suVmIdJkpzIjn8LEuD1IOvR17qBDnyz26T0fyF0MFxQbhmjG8uXmf2SCf1S1tc-lM18v03Y3qyDyYPHlBBXBwaAQwHiAr49tZHxEYiud5TxC5CLF_dgtET_uDpcA-zaY"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-high via-transparent to-transparent"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Heritage Callout -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-4xl mx-auto px-8 text-center">
+<span class="material-symbols-outlined text-5xl text-surface-tint mb-6" style="font-variation-settings: 'FILL' 1;">waves</span>
+<h2 class="font-headline text-4xl text-primary mb-6 italic">Stay Connected to the Current</h2>
+<p class="font-body text-lg text-on-surface-variant mb-10 leading-relaxed">
+                    Join our monthly digest of town events, heritage stories, and conservation efforts along the Suwannee.
+                </p>
+<div class="flex flex-col md:flex-row gap-4 max-w-lg mx-auto">
+<input class="flex-grow bg-surface-container-lowest border-none rounded-lg px-6 py-4 focus:ring-2 focus:ring-primary shadow-sm" placeholder="Your email address" type="email"/>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold hover:bg-primary-container transition-colors">Subscribe</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 bg-surface-container-lowest dark:bg-black tonal-shift background-color-shift-surface-container-low no-line">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8">
+<div class="md:col-span-1">
+<div class="font-noto-serif text-xl font-bold text-on-surface mb-6">White Springs</div>
+<p class="font-manrope text-sm tracking-wide text-on-surface-variant opacity-80 leading-relaxed">
+                    Preserving the legacy of Florida's historic river town through community engagement and cultural stewardship.
+                </p>
+</div>
+<div class="space-y-4">
+<h4 class="font-manrope font-bold text-[#004B63] dark:text-sky-300 uppercase tracking-widest text-xs">Governance</h4>
+<ul class="space-y-2">
+<li><a class="font-manrope text-sm tracking-wide text-on-surface-variant opacity-80 hover:text-[#004B63] hover:opacity-100 transition-opacity cursor-pointer" href="#">Public Records</a></li>
+<li><a class="font-manrope text-sm tracking-wide text-on-surface-variant opacity-80 hover:text-[#004B63] hover:opacity-100 transition-opacity cursor-pointer" href="#">Town Hall</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-manrope font-bold text-[#004B63] dark:text-sky-300 uppercase tracking-widest text-xs">Explore</h4>
+<ul class="space-y-2">
+<li><a class="font-manrope text-sm tracking-wide text-on-surface-variant opacity-80 hover:text-[#004B63] hover:opacity-100 transition-opacity cursor-pointer" href="#">Heritage Society</a></li>
+<li><a class="font-manrope text-sm tracking-wide text-on-surface-variant opacity-80 hover:text-[#004B63] hover:opacity-100 transition-opacity cursor-pointer" href="#">Contact</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-manrope font-bold text-[#004B63] dark:text-sky-300 uppercase tracking-widest text-xs">Legal</h4>
+<ul class="space-y-2">
+<li><a class="font-manrope text-sm tracking-wide text-on-surface-variant opacity-80 hover:text-[#004B63] hover:opacity-100 transition-opacity cursor-pointer" href="#">Privacy Policy</a></li>
+<li><a class="font-manrope text-sm tracking-wide text-on-surface-variant opacity-80 hover:text-[#004B63] hover:opacity-100 transition-opacity cursor-pointer" href="#">Accessibility</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-surface-variant/30 flex flex-col md:flex-row justify-between gap-4">
+<p class="font-manrope text-sm tracking-wide text-on-surface-variant opacity-80">
+                © 2024 White Springs Community Hub. Preserving the Suwannee River Legacy.
+            </p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors">social_leaderboard</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors">photo_camera</span>
+</div>
+</div>
+</footer>
+</body></html>

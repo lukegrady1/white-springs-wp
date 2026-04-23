@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#2a657e",
+                    "on-tertiary-fixed-variant": "#5a4304",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#e5e2dd",
+                    "primary-container": "#004b63",
+                    "tertiary-fixed": "#ffdf9b",
+                    "on-primary-container": "#83bad6",
+                    "on-error": "#ffffff",
+                    "on-surface": "#1c1c19",
+                    "secondary-fixed-dim": "#b6ccb7",
+                    "secondary-container": "#cfe6d0",
+                    "primary": "#003345",
+                    "on-secondary-fixed": "#0d1f12",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#96ceeb",
+                    "on-background": "#1c1c19",
+                    "surface-container-low": "#f6f3ee",
+                    "surface-dim": "#dcdad5",
+                    "surface": "#fcf9f4",
+                    "on-secondary-container": "#536856",
+                    "tertiary": "#3d2c00",
+                    "secondary-fixed": "#d2e8d3",
+                    "background": "#fcf9f4",
+                    "on-primary-fixed": "#001f2b",
+                    "outline": "#71787d",
+                    "on-secondary-fixed-variant": "#384b3b",
+                    "tertiary-fixed-dim": "#e4c379",
+                    "surface-container-high": "#ebe8e3",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#cfaf68",
+                    "surface-container": "#f0ede8",
+                    "inverse-on-surface": "#f3f0eb",
+                    "inverse-surface": "#31302d",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#40484c",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "secondary": "#4f6352",
+                    "on-tertiary-fixed": "#251a00",
+                    "tertiary-container": "#584203",
+                    "surface-container-highest": "#e5e2dd",
+                    "on-primary-fixed-variant": "#044d65",
+                    "surface-bright": "#fcf9f4",
+                    "primary-fixed-dim": "#96ceeb",
+                    "primary-fixed": "#bfe8ff",
+                    "outline-variant": "#c0c7cd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-transition {
+            background: linear-gradient(to bottom, var(--tw-gradient-from), var(--tw-gradient-to));
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="font-noto-serif text-xl font-bold text-primary dark:text-primary-fixed">White Springs Police</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-all duration-300 hover:text-primary-container font-medium" href="#">Services</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary pb-1 font-medium" href="#">Department</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-all duration-300 hover:text-primary-container font-medium" href="#">Resources</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-all duration-300 hover:text-primary-container font-medium" href="#">Reporting</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-all duration-300 hover:text-primary-container font-medium" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-bold active:scale-95 transition-transform duration-200">
+                Emergency Call
+            </button>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="relative h-[870px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="White Springs Police Cruiser" class="w-full h-full object-cover" data-alt="cinematic shot of a parked police cruiser with flashing blue and red lights reflected on wet asphalt at twilight near a historic town square" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOWe8KdsbfqkIk8ja98zjI33hNy1WaO1zdwYe6ZoMaR0zfyos2zGj6mHq0FBHyH1Q0_hPOliX-n9_F6IP91N3dps3n4z01rLfdvlh_RM0EsWNrqlTivM65akTVQYdEND2eu9C988-X_LRaKYKsnDcFdzu-xngc3150JWj64tXoiCzUCF5HtodinOj8T59CeFX9Ins43xQfgS_lDAOclUZ8R6JeWrGaeY5Jcy-mIkIA01F_GXC4fAUDfFjS1RBFYmxQ0ZFeSMKHVXA"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-primary/40"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full text-left">
+<div class="max-w-2xl">
+<h1 class="font-headline text-display-lg text-on-primary leading-tight mb-6">Police Department</h1>
+<p class="text-title-lg text-primary-fixed-dim font-light tracking-wide max-w-lg mb-8">Serving and Protecting Our Community with Honor and Vigilance.</p>
+<div class="flex gap-4">
+<button class="bg-secondary-fixed text-on-secondary-fixed px-8 py-3 rounded-xl font-bold shadow-2xl hover:translate-y-[-2px] transition-transform">Report an Incident</button>
+<button class="text-on-primary flex items-center gap-2 group">
+<span>Learn About Our History</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<main class="max-w-7xl mx-auto px-8 -mt-24 relative z-20 pb-24">
+<!-- Emergency Box / Contact Card -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+<div class="md:col-span-2 bg-surface-container-lowest p-12 rounded-xl shadow-2xl flex flex-col justify-between">
+<div>
+<h2 class="font-headline text-headline-md text-primary mb-4">WSPD Mission</h2>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">The White Springs Police Department is dedicated to preserving the heritage of our historic town through proactive order, community partnership, and the unwavering protection of all citizens and visitors along the Suwannee River.</p>
+</div>
+<div class="mt-8 flex items-center gap-4 border-t border-outline-variant/15 pt-8">
+<span class="material-symbols-outlined text-primary" data-icon="policy">policy</span>
+<span class="text-label-md uppercase tracking-widest text-on-surface-variant">Established for the preservation of White Springs</span>
+</div>
+</div>
+<div class="bg-primary text-on-primary p-12 rounded-xl flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-6xl mb-4" data-icon="emergency">emergency</span>
+<h3 class="font-bold text-2xl mb-2">IN CASE OF EMERGENCY DIAL 911</h3>
+<p class="text-primary-fixed-dim mb-8">Immediate assistance 24/7</p>
+<div class="w-full bg-primary-container py-4 rounded-lg">
+<p class="text-label-md uppercase tracking-tighter">Non-Emergency Line</p>
+<p class="text-2xl font-bold">(386) 397-2310</p>
+</div>
+</div>
+</div>
+<!-- Services Bento Grid -->
+<section class="mb-32">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<span class="text-secondary font-bold tracking-widest text-label-md uppercase">Department Core</span>
+<h2 class="font-headline text-display-lg text-primary">Public Services</h2>
+</div>
+<p class="max-w-md text-on-surface-variant text-body-lg">Specialized units and outreach programs designed to foster safety through engagement and professional enforcement.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Law Enforcement -->
+<div class="bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-high transition-colors group cursor-default">
+<div class="bg-primary-container/10 w-12 h-12 rounded-full flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="security" style="font-variation-settings: 'FILL' 1;">security</span>
+</div>
+<h3 class="font-headline text-xl text-primary mb-3">Law Enforcement</h3>
+<p class="text-on-surface-variant text-sm">24-hour patrol and rapid response teams dedicated to maintaining peace and safety.</p>
+</div>
+<!-- Crime Prevention -->
+<div class="bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-high transition-colors group cursor-default">
+<div class="bg-primary-container/10 w-12 h-12 rounded-full flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="lock" style="font-variation-settings: 'FILL' 1;">lock</span>
+</div>
+<h3 class="font-headline text-xl text-primary mb-3">Crime Prevention</h3>
+<p class="text-on-surface-variant text-sm">Educational initiatives and security assessments for homes and businesses.</p>
+</div>
+<!-- Traffic Enforcement -->
+<div class="bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-high transition-colors group cursor-default">
+<div class="bg-primary-container/10 w-12 h-12 rounded-full flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="traffic" style="font-variation-settings: 'FILL' 1;">traffic</span>
+</div>
+<h3 class="font-headline text-xl text-primary mb-3">Traffic Enforcement</h3>
+<p class="text-on-surface-variant text-sm">Ensuring road safety through modern monitoring and school zone protection.</p>
+</div>
+<!-- Community Outreach -->
+<div class="bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-high transition-colors group cursor-default">
+<div class="bg-primary-container/10 w-12 h-12 rounded-full flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="group" style="font-variation-settings: 'FILL' 1;">group</span>
+</div>
+<h3 class="font-headline text-xl text-primary mb-3">Community Outreach</h3>
+<p class="text-on-surface-variant text-sm">Building trust through youth programs, town halls, and resident engagement.</p>
+</div>
+</div>
+</section>
+<!-- Asymmetric About & Resources -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<div class="lg:col-span-7">
+<div class="relative mb-12">
+<img alt="Suwannee River Heritage" class="w-full h-[500px] object-cover rounded-xl" data-alt="peaceful view of the Suwannee river with ancient cypress trees draped in moss at sunrise, ethereal morning mist on water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0RE0PQW-5C7Coke2uGeaulSVCmQ2MZ5UTKlYOLV5PfvT8nNoAzLYFij4aPpkwuqE-xyBoE8_v6WQuX3rEUkEN9oL46St9n4CrGclg4M_pOTlDROvubWxgfG-rwPH-4tSj0nKuQrceEqoRBTFuJkOW5SBdh_dD5Yw71uRuNRyyQ39YyZx3V94h74adIpWi5YYu2kjswuXvb4yqb-WBffnLVkAOxvLw1OpxK6qOY38uoId1YrLXzcKxIg9zWDs51GzM7TkVtQfiXPM"/>
+<div class="absolute -bottom-8 -right-8 bg-surface p-8 rounded-xl shadow-xl hidden md:block max-w-xs">
+<p class="italic font-headline text-primary">"Order is the foundation upon which history and community are built."</p>
+</div>
+</div>
+<h2 class="font-headline text-display-lg text-primary mb-8">Rooted in Safety</h2>
+<div class="space-y-6 text-body-lg text-on-surface-variant">
+<p>White Springs is more than just a location; it's a testament to Florida’s enduring history. The White Springs Police Department understands that our role is unique. We are not just enforcement; we are the guardians of a lifestyle.</p>
+<p>Our commitment to small-town safety means every resident is known, and every concern is heard. By balancing modern policing techniques with a deep respect for our heritage, we ensure that White Springs remains a safe haven for generations to come.</p>
+</div>
+</div>
+<div class="lg:col-span-5 space-y-8">
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-sm">
+<h3 class="font-headline text-headline-md text-primary mb-8">Community Resources</h3>
+<div class="flex flex-col gap-4">
+<a class="flex items-center justify-between p-4 bg-surface rounded-lg hover:bg-secondary-container transition-all group" href="#">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="campaign">campaign</span>
+<span class="font-bold text-on-surface">Report a Tip</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-4 bg-surface rounded-lg hover:bg-secondary-container transition-all group" href="#">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="house">house</span>
+<span class="font-bold text-on-surface">Vacation House Check</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-4 bg-surface rounded-lg hover:bg-secondary-container transition-all group" href="#">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="visibility">visibility</span>
+<span class="font-bold text-on-surface">Neighborhood Watch</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Staff Section Container -->
+<div class="bg-secondary-container/30 p-10 rounded-xl border border-secondary-fixed-dim/20">
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="badge">badge</span>
+<h3 class="font-headline text-xl text-secondary">Department Staff</h3>
+</div>
+<div class="py-12 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-4xl text-outline-variant mb-3" data-icon="update">update</span>
+<p class="text-on-secondary-container italic">Staff listing coming soon</p>
+<p class="text-xs text-on-surface-variant mt-2 max-w-[200px]">We are currently updating our digital records to better serve you.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full bg-surface-container-highest dark:bg-surface-dim border-t border-outline-variant/15 w-full py-12 px-8 flex flex-col items-center gap-6">
+<div class="flex flex-col items-center gap-4">
+<span class="font-noto-serif text-lg text-primary">White Springs Police Department</span>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-on-surface-variant text-label-md uppercase tracking-wider underline underline-offset-4 decoration-primary/50 fade-in duration-500" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant text-label-md uppercase tracking-wider underline underline-offset-4 decoration-primary/50 fade-in duration-500" href="#">Accessibility</a>
+<a class="text-on-surface-variant text-label-md uppercase tracking-wider underline underline-offset-4 decoration-primary/50 fade-in duration-500" href="#">Public Records Request</a>
+<a class="text-on-surface-variant text-label-md uppercase tracking-wider underline underline-offset-4 decoration-primary/50 fade-in duration-500" href="#">Site Map</a>
+</div>
+</div>
+<p class="text-on-surface dark:text-on-surface-variant font-manrope text-label-md uppercase tracking-wider opacity-70">
+            © 2024 Town of White Springs Police Department. All Rights Reserved.
+        </p>
+</footer>
+</body></html>

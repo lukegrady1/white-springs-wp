@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Resident Services | White Springs</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700;900&amp;family=Manrope:wght@300;400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#0d1f12",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#584203",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-container": "#83bad6",
+                        "surface-tint": "#2a657e",
+                        "on-primary-fixed-variant": "#044d65",
+                        "secondary-fixed": "#d2e8d3",
+                        "surface": "#fcf9f4",
+                        "primary": "#003345",
+                        "inverse-on-surface": "#f3f0eb",
+                        "primary-fixed": "#bfe8ff",
+                        "on-surface-variant": "#40484c",
+                        "on-secondary-container": "#536856",
+                        "on-secondary-fixed-variant": "#384b3b",
+                        "inverse-primary": "#96ceeb",
+                        "on-error-container": "#93000a",
+                        "background": "#fcf9f4",
+                        "outline-variant": "#c0c7cd",
+                        "tertiary-fixed-dim": "#e4c379",
+                        "outline": "#71787d",
+                        "on-tertiary-fixed": "#251a00",
+                        "surface-dim": "#dcdad5",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffdf9b",
+                        "surface-container-low": "#f6f3ee",
+                        "secondary": "#4f6352",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e5e2dd",
+                        "surface-bright": "#fcf9f4",
+                        "on-tertiary-fixed-variant": "#5a4304",
+                        "secondary-fixed-dim": "#b6ccb7",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#31302d",
+                        "on-primary-fixed": "#001f2b",
+                        "tertiary": "#3d2c00",
+                        "on-background": "#1c1c19",
+                        "surface-variant": "#e5e2dd",
+                        "primary-fixed-dim": "#96ceeb",
+                        "secondary-container": "#cfe6d0",
+                        "primary-container": "#004b63",
+                        "on-surface": "#1c1c19",
+                        "on-tertiary-container": "#cfaf68",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#f0ede8",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#ebe8e3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px rgba(28, 28, 25, 0.06);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fcf9f4]/80 dark:bg-stone-900/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black text-[#004B63] dark:text-[#004B63] tracking-tight font-headline">White Springs</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#004B63] transition-colors font-['Noto_Serif'] text-lg font-medium" href="#">Heritage</a>
+<a class="text-[#004B63] border-b-2 border-[#004B63] pb-1 font-bold font-['Noto_Serif'] text-lg" href="#">Services</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#004B63] transition-colors font-['Noto_Serif'] text-lg font-medium" href="#">Parks</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#004B63] transition-colors font-['Noto_Serif'] text-lg font-medium" href="#">Community</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#004B63] transition-colors font-['Noto_Serif'] text-lg font-medium" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-fixed-variant px-6 py-2 rounded-full font-bold hover:opacity-80 transition-all duration-300 active:scale-95">
+                Report Issue
+            </button>
+</div>
+</nav>
+<main class="pt-24 min-h-screen">
+<!-- Hero Section -->
+<section class="relative h-[614px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-[0.85] contrast-[0.9]" data-alt="Dreamy landscape of mossy oak trees reflected in the dark tea-colored Suwannee River water at sunset with golden light filtering through leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2Ynv2LORaxwqaIemM494xXMs3h1l1LNbXI8aD9PbeV9-r_4XX4TCM5Y_Iuf_8su4f8tQ1o_IZwBIYrQmXQsnbzQsfYCWzSUlR2jtBkuQZGXQtSiCigutV6jRT0fD4IdeFAOf9Y1COw45hX4BkFMUmZyMYrDEajuznLr3GVcIi_xmLI-IA_dypVxF9mqyvbR6RLitVcVxzjnqBvARYDcdaNxotxKBhzFf4FkvZ2_OH1vWaXwQDuIuae9YaFPuVzJYZzZ9sOcSYP9U"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<span class="inline-block py-1 px-3 bg-tertiary-fixed text-on-tertiary-fixed-variant font-label text-xs uppercase tracking-[0.2em] mb-6 rounded-full">Official Resident Portal</span>
+<h1 class="font-headline text-6xl md:text-8xl text-surface font-black leading-tight tracking-tight mb-6">Resident Services</h1>
+<p class="font-body text-xl md:text-2xl text-surface/90 font-light max-w-lg leading-relaxed">
+                        Everything you need from your local government, curated for the modern resident of White Springs.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Main Content: Service Grid -->
+<section class="max-w-7xl mx-auto px-8 py-24">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<!-- Intro Text Column -->
+<div class="md:col-span-4 sticky top-32 mb-12 md:mb-0">
+<h2 class="font-headline text-3xl text-primary font-bold mb-6">Direct Access to Town Hall</h2>
+<p class="text-on-surface-variant font-body leading-relaxed mb-8">
+                        Our digital archive provides streamlined access to municipal documents, payment portals, and civic engagement tools. Select a category to begin your request.
+                    </p>
+<div class="h-1 w-24 bg-tertiary-fixed-dim"></div>
+</div>
+<!-- Asymmetric Bento Grid Column -->
+<div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+<!-- Card 1: Large Featured -->
+<div class="sm:col-span-2 group bg-surface-container hover:bg-primary transition-all duration-500 rounded-xl p-8 editorial-shadow flex flex-col justify-between min-h-[280px]">
+<div class="flex justify-between items-start">
+<div class="w-16 h-16 bg-white/10 flex items-center justify-center rounded-full text-primary group-hover:text-surface transition-colors">
+<span class="material-symbols-outlined text-4xl" data-icon="payments">payments</span>
+</div>
+<span class="material-symbols-outlined text-stone-300 group-hover:text-white/40 text-4xl" data-icon="arrow_outward">arrow_outward</span>
+</div>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-2 group-hover:text-surface transition-colors">Pay a Utility Bill</h3>
+<p class="font-body text-on-surface-variant group-hover:text-surface/80 transition-colors">Manage your utility account, view historical usage, and set up automated payments securely online.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface-container-low hover:bg-primary transition-all duration-500 rounded-xl p-6 editorial-shadow flex flex-col gap-12">
+<span class="material-symbols-outlined text-3xl text-primary group-hover:text-surface transition-colors" data-icon="description">description</span>
+<div>
+<h3 class="font-headline text-xl font-bold mb-2 group-hover:text-surface transition-colors">Forms &amp; Applications</h3>
+<p class="text-sm font-body text-on-surface-variant group-hover:text-surface/80 transition-colors leading-relaxed">Download official forms for permits and municipal services.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface-container-high hover:bg-primary transition-all duration-500 rounded-xl p-6 editorial-shadow flex flex-col gap-12">
+<span class="material-symbols-outlined text-3xl text-primary group-hover:text-surface transition-colors" data-icon="verified">verified</span>
+<div>
+<h3 class="font-headline text-xl font-bold mb-2 group-hover:text-surface transition-colors">Permits &amp; Licenses</h3>
+<p class="text-sm font-body text-on-surface-variant group-hover:text-surface/80 transition-colors leading-relaxed">Everything needed for building permits and business certifications.</p>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group bg-surface-container-low hover:bg-primary transition-all duration-500 rounded-xl p-6 editorial-shadow flex flex-col gap-12">
+<span class="material-symbols-outlined text-3xl text-primary group-hover:text-surface transition-colors" data-icon="folder_open">folder_open</span>
+<div>
+<h3 class="font-headline text-xl font-bold mb-2 group-hover:text-surface transition-colors">Public Records Request</h3>
+<p class="text-sm font-body text-on-surface-variant group-hover:text-surface/80 transition-colors leading-relaxed">Formal document requests per Florida Statute 119 transparency laws.</p>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group bg-surface-container-high hover:bg-primary transition-all duration-500 rounded-xl p-6 editorial-shadow flex flex-col gap-12">
+<span class="material-symbols-outlined text-3xl text-primary group-hover:text-surface transition-colors" data-icon="gavel">gavel</span>
+<div>
+<h3 class="font-headline text-xl font-bold mb-2 group-hover:text-surface transition-colors">Bid Opportunities</h3>
+<p class="text-sm font-body text-on-surface-variant group-hover:text-surface/80 transition-colors leading-relaxed">Open procurement opportunities and current RFPs for vendors.</p>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group bg-surface-container-low hover:bg-primary transition-all duration-500 rounded-xl p-6 editorial-shadow flex flex-col gap-12">
+<span class="material-symbols-outlined text-3xl text-primary group-hover:text-surface transition-colors" data-icon="work">work</span>
+<div>
+<h3 class="font-headline text-xl font-bold mb-2 group-hover:text-surface transition-colors">Job Openings</h3>
+<p class="text-sm font-body text-on-surface-variant group-hover:text-surface/80 transition-colors leading-relaxed">Join our team and serve the historic community of White Springs.</p>
+</div>
+</div>
+<!-- Card 7 -->
+<div class="group bg-tertiary-fixed hover:bg-primary transition-all duration-500 rounded-xl p-6 editorial-shadow flex flex-col gap-12">
+<span class="material-symbols-outlined text-3xl text-primary group-hover:text-surface transition-colors" data-icon="report_problem">report_problem</span>
+<div>
+<h3 class="font-headline text-xl font-bold mb-2 group-hover:text-surface transition-colors">Report an Issue</h3>
+<p class="text-sm font-body text-on-surface-variant group-hover:text-surface/80 transition-colors leading-relaxed">Submit reports for potholes, broken streetlights, or maintenance needs.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Contact Teaser -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<div class="bg-primary text-surface p-12 rounded-xl flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
+<div class="absolute -right-20 -bottom-20 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
+<div class="relative z-10 max-w-lg">
+<h2 class="font-headline text-4xl font-bold mb-4">Can't find what you're looking for?</h2>
+<p class="font-body text-surface/70">Our Town Hall staff is available Monday through Friday to assist you with more complex inquiries or in-person filings.</p>
+</div>
+<div class="relative z-10 flex gap-4">
+<button class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-8 py-4 font-bold rounded-lg hover:opacity-90 transition-all">Call Town Hall</button>
+<button class="border border-white/30 text-white px-8 py-4 font-bold rounded-lg hover:bg-white/10 transition-all">In-Person Guide</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-auto bg-stone-100 dark:bg-stone-950 flex flex-col md:flex-row justify-between items-center px-12 border-t border-stone-200 dark:border-stone-800">
+<div class="flex flex-col mb-8 md:mb-0">
+<div class="text-xl font-bold text-[#004B63] font-headline mb-2">White Springs</div>
+<p class="font-['Manrope'] text-sm uppercase tracking-widest text-stone-500">© 2024 Town of White Springs. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Manrope'] text-sm uppercase tracking-widest text-stone-500 hover:text-stone-800 transition-colors underline decoration-[#004B63]/30 underline-offset-4 opacity-90 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-['Manrope'] text-sm uppercase tracking-widest text-stone-500 hover:text-stone-800 transition-colors underline decoration-[#004B63]/30 underline-offset-4 opacity-90 hover:opacity-100" href="#">Accessibility</a>
+<a class="font-['Manrope'] text-sm uppercase tracking-widest text-stone-500 hover:text-stone-800 transition-colors underline decoration-[#004B63]/30 underline-offset-4 opacity-90 hover:opacity-100" href="#">Public Records</a>
+<a class="font-['Manrope'] text-sm uppercase tracking-widest text-stone-500 hover:text-stone-800 transition-colors underline decoration-[#004B63]/30 underline-offset-4 opacity-90 hover:opacity-100" href="#">Sitemap</a>
+</div>
+</footer>
+</body></html>

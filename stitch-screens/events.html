@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Events | White Springs Heritage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "secondary-fixed": "#d2e8d3",
+                "on-tertiary-fixed-variant": "#5a4304",
+                "on-error": "#ffffff",
+                "error-container": "#ffdad6",
+                "on-surface-variant": "#40484c",
+                "surface-container-highest": "#e5e2dd",
+                "surface-dim": "#dcdad5",
+                "outline-variant": "#c0c7cd",
+                "tertiary": "#3d2c00",
+                "surface-tint": "#2a657e",
+                "secondary": "#4f6352",
+                "surface-container-low": "#f6f3ee",
+                "inverse-surface": "#31302d",
+                "tertiary-fixed-dim": "#e4c379",
+                "on-secondary-container": "#536856",
+                "inverse-primary": "#96ceeb",
+                "secondary-container": "#cfe6d0",
+                "on-primary-fixed-variant": "#044d65",
+                "surface-container-high": "#ebe8e3",
+                "surface-bright": "#fcf9f4",
+                "on-secondary-fixed-variant": "#384b3b",
+                "tertiary-fixed": "#ffdf9b",
+                "primary-container": "#004b63",
+                "on-secondary-fixed": "#0d1f12",
+                "outline": "#71787d",
+                "on-tertiary-container": "#cfaf68",
+                "on-tertiary-fixed": "#251a00",
+                "surface-variant": "#e5e2dd",
+                "on-primary-fixed": "#001f2b",
+                "surface-container": "#f0ede8",
+                "on-tertiary": "#ffffff",
+                "primary": "#003345",
+                "surface-container-lowest": "#ffffff",
+                "on-background": "#1c1c19",
+                "error": "#ba1a1a",
+                "secondary-fixed-dim": "#b6ccb7",
+                "surface": "#fcf9f4",
+                "on-surface": "#1c1c19",
+                "on-secondary": "#ffffff",
+                "on-primary": "#ffffff",
+                "primary-fixed": "#bfe8ff",
+                "on-error-container": "#93000a",
+                "background": "#fcf9f4",
+                "inverse-on-surface": "#f3f0eb",
+                "primary-fixed-dim": "#96ceeb",
+                "on-primary-container": "#83bad6",
+                "tertiary-container": "#584203"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "fontFamily": {
+                "headline": ["Noto Serif"],
+                "body": ["Manrope"],
+                "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 py-4 max-w-full">
+<div class="text-2xl font-serif italic text-primary dark:text-primary-container">White Springs Heritage</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label text-xs uppercase tracking-wider" href="#">Discover</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-tertiary pb-1 font-bold font-label text-xs uppercase tracking-wider" href="#">Events</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label text-xs uppercase tracking-wider" href="#">History</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label text-xs uppercase tracking-wider" href="#">Visit</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label text-xs uppercase tracking-wider" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:block relative">
+<input class="bg-surface-container-high border-none rounded-full px-4 py-2 text-sm focus:ring-2 focus:ring-primary w-64" placeholder="Search events..." type="text"/>
+</div>
+<button class="text-primary flex items-center">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="flex-grow pt-24">
+<!-- Hero Section -->
+<section class="relative px-8 py-20 md:py-32 overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 z-10">
+<span class="font-label text-xs uppercase tracking-[0.2em] text-secondary mb-4 block">Town Gathering</span>
+<h1 class="text-5xl md:text-7xl font-headline text-primary mb-6 leading-tight">Community Events</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-xl leading-relaxed font-body">
+                        From the rhythmic echoes of the Florida Folk Festival to the quiet governance of our Town Council, stay connected with the happenings that weave the fabric of White Springs.
+                    </p>
+</div>
+<div class="lg:col-span-5 relative aspect-[4/5] md:aspect-square lg:aspect-auto h-[400px] lg:h-[600px]">
+<div class="absolute inset-0 bg-surface-container-highest rounded-lg -rotate-3 translate-x-4"></div>
+<img alt="Suwannee River Heritage Event" class="absolute inset-0 w-full h-full object-cover rounded-lg shadow-xl z-0" data-alt="atmospheric photo of a wooden stage under live oak trees with moss, dappled sunlight, and a vintage folk festival vibe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM33guh7XBYo3Kuq9s7oPdPKDwP8T8zJF10wCnba-TKrilBOxp5MBpn_ysw14h3Q_fUAGSWKin6oMs0Q8K8gOZyRzLd0yhtURBgFYAj47uy2q81NprZuq_qFVM86pPbxaCkV9tPlnzpkLkR9dCGzLFINVdWniU0EG_tezbvnsIM91JHgb1G2AxHEg59w6W6rMfQb5ZIva1ibWCcpq3mEmxVIw9dvETyY84ccSip6v4aGoxLYuuQrub0gkWSFTJNWrcrSHZ9CYotrE"/>
+</div>
+</div>
+<!-- Decorative Element -->
+<div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-outline-variant/30 to-transparent"></div>
+</section>
+<!-- Filter System -->
+<section class="sticky top-16 z-40 bg-surface/90 backdrop-blur-sm py-8 px-8">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex flex-wrap gap-2">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-label text-xs uppercase tracking-widest transition-all">All Events</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label text-xs uppercase tracking-widest hover:bg-surface-variant transition-all">Government</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label text-xs uppercase tracking-widest hover:bg-surface-variant transition-all">Festivals</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label text-xs uppercase tracking-widest hover:bg-surface-variant transition-all">Community</button>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant border-b border-outline-variant/20 pb-2">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_month">calendar_month</span>
+<span class="font-label text-xs uppercase tracking-widest">Showing: Year 2024</span>
+</div>
+</div>
+</section>
+<!-- Events Grid -->
+<section class="px-8 py-12 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+<!-- Event Card 1: Florida Folk Festival -->
+<article class="group bg-surface-container-low rounded-lg overflow-hidden flex flex-col transition-all hover:translate-y-[-4px]">
+<div class="relative h-64 overflow-hidden">
+<img alt="Florida Folk Festival" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close up of a banjo and acoustic guitar leaning against a rustic wooden wall with warm stage lighting in a historic park setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRgNYiFOdjGfMlANChLXMp8g3mgUGb8h1q1Xr_pE89tH4kqIIiy4ZO1lZXw7jDYk9FmdurVZj-nbqOLMkNSXOw0_qjhe35EPulnTK5CACZv7ECfMlihaGyQDHOXthQAf3cBno9ih_WlWPOFkK64xv_YIDFRpzzd99bV5thbzvJ-Ez_spW109OEHHKw7FYRThg12TjDmo4NVqhWqCqrjTu1Pmz--KSAVIHQyAE-EQqY--RaDKGUNyY4fQYmfs7X3e_VWcN88TS_7As"/>
+<div class="absolute top-4 left-4 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-sm shadow-sm font-label text-xs uppercase tracking-widest font-bold">Festivals</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-4">
+<div class="text-primary-container font-bold">
+<p class="text-3xl font-headline leading-none">24-26</p>
+<p class="text-sm font-label uppercase tracking-widest mt-1">May 2024</p>
+</div>
+<button class="p-2 rounded-full hover:bg-error-container hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<h3 class="text-2xl font-headline text-primary mb-2">Florida Folk Festival</h3>
+<p class="text-on-surface-variant font-label text-xs uppercase tracking-wider mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            Stephen Foster Culture Center
+                        </p>
+<p class="text-body-lg text-on-surface-variant/80 mb-8 line-clamp-3 leading-relaxed">
+                            A Memorial Day Weekend tradition since 1953. Experience Florida’s finest traditional musicians, storytellers, and craftspeople on the banks of the Suwannee.
+                        </p>
+<div class="mt-auto flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<div class="text-xs font-label text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+                                All Day
+                            </div>
+<button class="text-primary font-bold text-xs uppercase tracking-[0.15em] flex items-center gap-2 group-hover:gap-4 transition-all">
+                                View Details
+                                <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Event Card 2: Town Council Meeting -->
+<article class="group bg-surface-container-low rounded-lg overflow-hidden flex flex-col transition-all hover:translate-y-[-4px]">
+<div class="relative h-64 overflow-hidden bg-surface-container-highest">
+<img alt="Town Hall" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Interior of a classic town hall meeting room with polished wood podium, historic maps on walls, and rows of empty wooden chairs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk3Oe-VQxIgmXEsstjszb-Oeea4HFa_UptzMVqL7TwFIMTGyo2Hv4J0668LI7Ec3KXp6lfmtVnJ7JGG9hkFtzWQiBH7ZP4VEU7unQY-U1vfDbaw6O03-4vrgqQxaEV6CvtmFe3WbIlkj2lji0HhuPdFAWiJBB_QLscDFXHMZuClpgC_5NSp8qsSyJQptoMWl-POZSgIXNI0YcmG7jyAyVGzrqCg3Vccz6amxxKHZMRKlZZ9ahoLUDrxrQWDCJCBknZqf6itnjOcL4"/>
+<div class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-sm shadow-sm font-label text-xs uppercase tracking-widest font-bold">Government</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-4">
+<div class="text-primary-container font-bold">
+<p class="text-3xl font-headline leading-none">12</p>
+<p class="text-sm font-label uppercase tracking-widest mt-1">Mar 2024</p>
+</div>
+<button class="p-2 rounded-full hover:bg-error-container hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<h3 class="text-2xl font-headline text-primary mb-2">Town Council Meeting</h3>
+<p class="text-on-surface-variant font-label text-xs uppercase tracking-wider mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            White Springs Town Hall
+                        </p>
+<p class="text-body-lg text-on-surface-variant/80 mb-8 line-clamp-3 leading-relaxed">
+                            Join us for our monthly public meeting to discuss town improvements, community planning, and local heritage preservation initiatives.
+                        </p>
+<div class="mt-auto flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<div class="text-xs font-label text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+                                6:30 PM
+                            </div>
+<button class="text-primary font-bold text-xs uppercase tracking-[0.15em] flex items-center gap-2 group-hover:gap-4 transition-all">
+                                View Details
+                                <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Event Card 3: Farmers Market -->
+<article class="group bg-surface-container-low rounded-lg overflow-hidden flex flex-col transition-all hover:translate-y-[-4px]">
+<div class="relative h-64 overflow-hidden bg-surface-container-highest">
+<img alt="Farmers Market" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Vibrant array of fresh local produce at an outdoor market with crates of citrus, tomatoes, and greens in soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-IsJMiGUiIXDZ7YcNOfaUCVJPYvvF6z9ww1Ixej_k2MePNdCvXeOG14-IDGZP5pGufI-4toQso8gJVipgAULdpRJKKGRA5ZGStXwsL737_Zmpcspmw88vIhMTJnFjgvxfKcreJySaxPEWttc1lbMXevkgOpkHZjbaHhXL6q0rPIOEetKuqmWuQbNgbXZh9D130Lb1RizLEBJIRbRP0wzY57wJP5gTLyzxokunbflmdfSD6514QQTC3FtcLLm1OjzjNmptX9V6iJs"/>
+<div class="absolute top-4 left-4 bg-tertiary text-on-tertiary px-3 py-1 rounded-sm shadow-sm font-label text-xs uppercase tracking-widest font-bold">Community</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-4">
+<div class="text-primary-container font-bold">
+<p class="text-3xl font-headline leading-none">09</p>
+<p class="text-sm font-label uppercase tracking-widest mt-1">Mar 2024</p>
+</div>
+<button class="p-2 rounded-full hover:bg-error-container hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<h3 class="text-2xl font-headline text-primary mb-2">Farmers Market</h3>
+<p class="text-on-surface-variant font-label text-xs uppercase tracking-wider mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            Riverside Park
+                        </p>
+<p class="text-body-lg text-on-surface-variant/80 mb-8 line-clamp-3 leading-relaxed">
+                            Support local growers and artisans every Saturday morning. Fresh honey, seasonal produce, and hand-crafted Florida goods available for all.
+                        </p>
+<div class="mt-auto flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<div class="text-xs font-label text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+                                8:00 AM
+                            </div>
+<button class="text-primary font-bold text-xs uppercase tracking-[0.15em] flex items-center gap-2 group-hover:gap-4 transition-all">
+                                View Details
+                                <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Event Card 4: Antique Car Show -->
+<article class="group bg-surface-container-low rounded-lg overflow-hidden flex flex-col transition-all hover:translate-y-[-4px]">
+<div class="relative h-64 overflow-hidden bg-surface-container-highest">
+<img alt="Antique Car Show" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Polished chrome details of a vintage 1950s turquoise automobile reflecting trees at a sunny heritage park event" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP_WEfJfW7kARBl1hgmBDoK-dP_HcKsZRHqbLRqYmLSs0X5MBLtQbfj-dH4TbXseU_G_hwm2EHsgH1l8DjdrXzVaCnJyBg_ANdMZhPYAeGfhOx0ui4-dWoV7WL0jOD8_LhQB2QdKrOn_mPFiN2aa6Md6SknQg_bKklzKHbajUAuXeq_Aa7q0cXksFb7x-eiplMzX7hSgcTkcUbamPTpPc-eZe_3OHTJb8OV8pwLaeZkVth4ddnBj3fE31MdiIY1jFESorSE0IPPbk"/>
+<div class="absolute top-4 left-4 bg-tertiary text-on-tertiary px-3 py-1 rounded-sm shadow-sm font-label text-xs uppercase tracking-widest font-bold">Community</div>
+</div>
+<div class="p-8 flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-4">
+<div class="text-primary-container font-bold">
+<p class="text-3xl font-headline leading-none">20</p>
+<p class="text-sm font-label uppercase tracking-widest mt-1">Apr 2024</p>
+</div>
+<button class="p-2 rounded-full hover:bg-error-container hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<h3 class="text-2xl font-headline text-primary mb-2">Antique Car Show</h3>
+<p class="text-on-surface-variant font-label text-xs uppercase tracking-wider mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            Heritage Park
+                        </p>
+<p class="text-body-lg text-on-surface-variant/80 mb-8 line-clamp-3 leading-relaxed">
+                            A showcase of automotive history featuring classic and vintage cars from across the Southeast. Fun for all ages with food trucks and live music.
+                        </p>
+<div class="mt-auto flex items-center justify-between pt-6 border-t border-outline-variant/10">
+<div class="text-xs font-label text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+                                10:00 AM
+                            </div>
+<button class="text-primary font-bold text-xs uppercase tracking-[0.15em] flex items-center gap-2 group-hover:gap-4 transition-all">
+                                View Details
+                                <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mt-20 py-24 bg-surface-container-lowest">
+<div class="max-w-5xl mx-auto px-8 text-center">
+<div class="inline-block p-4 bg-primary-fixed rounded-full mb-8">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="event_note">event_note</span>
+</div>
+<h2 class="text-4xl md:text-5xl font-headline text-primary mb-6">Host an Event in White Springs?</h2>
+<p class="text-lg text-on-surface-variant mb-10 max-w-2xl mx-auto font-body leading-relaxed">
+                    We welcome community-led gatherings that celebrate our heritage, culture, and neighborly spirit. Submit your event proposal for consideration in our town calendar.
+                </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="w-full sm:w-auto px-10 py-4 bg-primary text-on-primary rounded-lg font-label text-xs uppercase tracking-widest font-bold shadow-lg hover:shadow-primary/20 transition-all active:scale-95">Submit an Event</button>
+<button class="w-full sm:w-auto px-10 py-4 border-2 border-primary text-primary rounded-lg font-label text-xs uppercase tracking-widest font-bold hover:bg-primary/5 transition-all">Download Guidelines</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-surface-container-lowest dark:bg-surface-container-high border-t border-outline-variant/10">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-10 w-full max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0">
+<div class="text-lg font-serif text-secondary mb-2">White Springs Heritage</div>
+<p class="text-[0.875rem] text-on-surface-variant font-body">© 2024 Town of White Springs. Preserving the Suwannee River Legacy.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-[0.75rem] text-on-surface-variant hover:text-primary transition-colors font-label uppercase tracking-wider" href="#">Privacy Policy</a>
+<a class="text-[0.75rem] text-on-surface-variant hover:text-primary transition-colors font-label uppercase tracking-wider" href="#">Accessibility</a>
+<a class="text-[0.75rem] text-on-surface-variant hover:text-primary transition-colors font-label uppercase tracking-wider" href="#">Town Hall</a>
+<a class="text-[0.75rem] text-on-surface-variant hover:text-primary transition-colors font-label uppercase tracking-wider" href="#">Sitemap</a>
+</div>
+<div class="mt-8 md:mt-0 flex gap-4">
+<button class="p-2 rounded-full border border-outline-variant/30 text-secondary hover:bg-secondary-fixed transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="share">share</span>
+</button>
+<button class="p-2 rounded-full border border-outline-variant/30 text-secondary hover:bg-secondary-fixed transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="rss_feed">rss_feed</span>
+</button>
+</div>
+</div>
+</footer>
+</body></html>
